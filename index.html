@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos Acadêmicos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>Eventos Acadêmicos</h1>
+      <p>Cadastre e acompanhe os eventos da instituição.</p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="cartao" aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Novo evento</h2>
+      <form id="form-evento" novalidate>
+        <label for="titulo">Título *</label>
+        <input id="titulo" name="titulo" type="text" maxlength="150" required>
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" rows="3"></textarea>
+
+        <div class="linha">
+          <div>
+            <label for="data_evento">Data *</label>
+            <input id="data_evento" name="data_evento" type="date" required>
+          </div>
+          <div>
+            <label for="local">Local *</label>
+            <input id="local" name="local" type="text" maxlength="100" required>
+          </div>
+        </div>
+
+        <button type="submit" id="btn-salvar">Cadastrar evento</button>
+        <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="cartao" aria-labelledby="titulo-lista">
+      <div class="cabecalho-lista">
+        <h2 id="titulo-lista">Eventos cadastrados</h2>
+        <button type="button" id="btn-atualizar" class="secundario">Atualizar</button>
+      </div>
+      <p id="estado-lista" class="estado">Carregando eventos...</p>
+      <ul id="lista-eventos" class="lista"></ul>
+    </section>
+  </main>
+
+  <footer class="container rodape">
+    Supabase (PostgreSQL) · Render (Node.js + Express) · Vercel (HTML, CSS e JS)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
