@@ -1,6 +1,6 @@
 // URL pública da API hospedada no Render (produção).
 // Ao abrir o site localmente (localhost), usa a API local para desenvolvimento.
-const API_PRODUCAO = 'https://eventos-academicos-api.onrender.com';
+const API_PRODUCAO = 'https://841382-841631-eventos-academicos-api.onrender.com';
 const API_LOCAL = 'http://localhost:3000';
 
 const API_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
