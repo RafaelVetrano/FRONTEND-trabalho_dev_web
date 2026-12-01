@@ -1,3 +1,8 @@
+# ALUNOS:
+  Rafael Vetrano Cairo - 841382
+  Guilherme Pazoti Neto - 841631
+
+
 # Frontend – Gerenciamento de Eventos Acadêmicos
 
 Interface em **HTML, CSS e JavaScript** puro, hospedada na **Vercel**, que consome a API do Render para cadastrar e listar eventos acadêmicos.
